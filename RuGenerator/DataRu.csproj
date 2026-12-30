@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><ImplicitUsings>enable</ImplicitUsings></PropertyGroup><ItemGroup><Reference Include="Meitou.Data"><HintPath>$(MeitouClientRoot)src/Meitou.Data/bin/Release/net11.0/Meitou.Data.dll</HintPath></Reference></ItemGroup></Project>

@@ -1,0 +1,1 @@
+Run with mods directory and a temporary output directory as arguments. Copy only the matching .translation file. Adjust the project reference to your Meitou.Data build.

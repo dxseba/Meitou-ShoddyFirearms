@@ -24,6 +24,7 @@ public sealed class ShoddyFirearmsMod : IMod
 
     public void Initialize(ModContext context)
     {
+        new global::Meitou.ShoddyFirearmsRussian.Mod().Initialize(context);
         int count = Sounds.Keys.Count(id => context.Data.Find(id) is not null);
         context.Log($"Shoddy Firearms: {count}/{Sounds.Count} weapon records, {Sounds.Values.Distinct().Count()} firing events");
         if (count == 0 || context.Data.Find("13-FSE-ShoddyMuskets.mod") is null)
